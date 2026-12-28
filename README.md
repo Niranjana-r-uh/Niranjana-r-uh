@@ -17,29 +17,58 @@ I enjoy exploring new technologies, solving problems and building projects that 
 - **Expected Graduation:** 2029
 
 ---
-
 ### 💻 Technical Skills
 
 **Programming Languages**
 - Python
 - C
+- Java
+  
+**Front-End Development & UI Design**
+- UI/UX Fundamentals
+- User Interface Prototyping
+- Lovable AI
+- HTML5 and CSS3 (learning)
+- JavaScript (learning)
+- React.js (learning)
 
-**AI & Machine Learning**
+**Artificial Intelligence & Machine Learning**
 - Machine Learning Fundamentals
-- Data Analysis
+- AI/ML Concepts
+- Data Analysis Fundamentals
 
-**IoT & Cloud**
+**IoT & Embedded Systems**
 - ESP32
+- ADXL335 Accelerometer
 - Sensor Integration
 - GPS Integration
+- IoT-based System Development
+- Real-time Data Monitoring
+
+**Cloud, Database & APIs**
 - Firebase Realtime Database
 - Telegram Bot API
+- Google Maps Link Integration
+- MySQL (project technology)
+
+**Software Design & Development**
+- UML Class Diagrams
+- Software Design
+- Object-Oriented Programming Fundamentals
+- UI Prototyping
+- Lovable AI
+
+**Tools & Productivity**
+- MS Word
+- MS Excel
+- MS PowerPoint
 
 **Currently Exploring**
+- HTML5 and CSS3
+- JavaScript
+- React.js
 - NumPy and Pandas
 - Scikit-learn
-- HTML, CSS and JavaScript
-- React.js
 - Generative AI
 - Data Engineering
 
@@ -47,15 +76,43 @@ I enjoy exploring new technologies, solving problems and building projects that 
 
 ### 🚀 Projects
 
-**Accident Detection and Alert System**
+#### 1. Blood Bank Management System (Design & Prototype)
+*Mini Project | Team of 4 | 2026–27*
 
-An IoT-based system designed to detect vehicle accidents and send automatic emergency alerts.
+A proposed system to organize and manage blood donors, recipients, donations, blood stock and blood requests.
 
-- ESP32 and ADXL335 accelerometer integration.
-- GPS-based location tracking.
-- Firebase Realtime Database for remote monitoring.
-- Telegram Bot API for automated accident notifications.
-- Threshold-based impact detection and false-alert reduction.
+**My Contributions:**
+- Co-designed the system workflow for managing donor and recipient records.
+- Contributed to the user interface prototype using Lovable.
+- Participated in modelling the UML class design.
+- Explored the proposed software architecture and database structure.
+
+**Technologies & Tools:**
+- Lovable AI – UI Prototyping
+- UML – Class Design
+- Java Swing – Proposed Implementation
+- MySQL – Proposed Database
+
+#### 2. Accident Detection and Alert System
+*Mini Project | Team of 4 | 2025–26*
+
+An IoT-based system designed to detect vehicle accidents and automatically send emergency alerts with location information.
+
+**My Contributions:**
+- Co-developed an accident detection system using ESP32 and an ADXL335 accelerometer.
+- Used threshold-based analysis of three-axis acceleration data to identify sudden impacts.
+- Implemented cooldown intervals and alert limits to reduce false notifications.
+- Integrated GPS location tracking and Firebase Realtime Database for remote monitoring.
+- Used Telegram Bot API to send automated accident alerts with Google Maps location links.
+- Participated in testing using simulated vehicle impacts.
+
+**Technologies & Tools:**
+- ESP32
+- ADXL335 Accelerometer
+- GPS Module
+- Firebase Realtime Database
+- Telegram Bot API
+- Google Maps Integration
 
 ---
 
